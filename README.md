@@ -1,21 +1,23 @@
-# Resona — local release
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/resona-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/resona-light.svg"><img src="assets/resona-dark.svg" alt="Resona — sound in code" width="100%"></picture>
 
-Home: `index.html`. Converter: `convert.html`. Both share the same responsive visual system.
+<p align="center"><a href="https://resona.lol"><b>Open Resona ↗</b></a> &nbsp;·&nbsp; <a href="#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="#compatibility">Compatibility</a></p>
 
-Audio conversion runs entirely in a browser worker. No conversion API, upload endpoint or account server is needed. Only the static `dist/` directory is meant to be public. Keep this source repository private.
+## sound, in code.
 
-## Run or deploy
+Reconstruct audio as a Roblox Luau script, locally in your browser. No conversion server, account, or new Roblox audio upload is required.
 
-A prebuilt release is in `dist/`. From that directory, run `python -m http.server 8080` and open `http://localhost:8080` in a browser. Serve over HTTPS in production. Do not open the HTML directly from disk, since workers and WASM loading require a web origin. For resona.lol, publish only the contents of `dist/` to a static hosting provider. Do not publish this source archive, `src/`, `tools/`, `test/` or `dev/`.
+## how it works
 
-## Rebuild
+1. Choose an audio file.
+2. Reconstruct and compare the original with the simulated preview.
+3. Copy the Luau script or export a Studio model.
 
-Requirements: Node 20+, TypeScript 5.x (`npm install`), and clang with the wasm32 target and wasm-ld. Run `npm run build`, then `npm test`. `npm run debug` generates a separate `dev/` directory with real console diagnostics; serve it locally and never deploy it. The compiled FFT uses the same double-precision transform as the earlier engine. Other reconstruction logic remains in JavaScript; production bound identifiers are shortened and comments removed. No source maps are emitted.
+## compatibility
 
-## Protection and limits
+Resona uses Roblox sound objects and an existing reference tone. The reference asset must be available to your experience. The browser preview is a simulation, not an in-game recording; Roblox playback remains experimental. Only convert audio you own or have permission to use.
 
-The public activity display shows real stage and percentage only. Developer logs retain detailed measurements, but are excluded from the release. The generated Luau contains playback data and its playback runtime, not the converter analysis implementation. Success prints and explanatory implementation comments are removed; actionable playback errors remain. The audio tag is mixed into the opening before analysis. The packed playback data is masked with a randomized seed and checked for accidental corruption. This is not strong encryption, authentication, or DRM: the decoder and seed must be available to Roblox. Client-side code and WASM are inspectable; a determined party can reverse engineer them or recreate the technique. A paid tag-free export would need server-side entitlement enforcement and a threat model beyond local masking.
+<details><summary>Distribution & privacy</summary>
 
-## Verification
+This repository contains only the production website. Audio processing happens on your device. The original reconstruction source, tools and diagnostic data are maintained privately. All rights reserved; no redistribution or modification license is granted for the proprietary implementation.
 
-The release tests run the transformed production worker and compiled WASM on a 12-second synthetic source, validate the full preview duration and masked payload integrity, and check the release directory for source maps and diagnostic output. The environment blocks Chromium navigation to the local server, so browser UI regression testing was not completed here. Actual Roblox playback and perceived sound quality remain unverified. Only use audio you own or have permission to use.
+</details>

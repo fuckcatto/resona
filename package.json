@@ -1,1 +1,0 @@
-{"name":"resona-local","version":"0.9.0","private":true,"scripts":{"build":"sh tools/build-kernel.sh && node tools/build.cjs","debug":"sh tools/build-kernel.sh && node tools/build.cjs --debug","test":"node --test test/*.test.cjs"},"devDependencies":{"typescript":"^5.8.3"},"engines":{"node":">=20"}}
