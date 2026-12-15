@@ -6,6 +6,21 @@
 
 Reconstruct audio as a Roblox Luau script, locally in your browser. No conversion server, account, or new Roblox audio upload is required.
 
+<img src="docs/readme/reconstruction.svg" width="100%" alt="Illustrated source waveform, reconstruction stages and Luau export">
+
+<details><summary>Choose a workflow</summary>
+
+- **Compare:** import your own audio and listen to the original and reconstructed simulation before exporting.
+- **Export:** copy the generated Luau or use the Studio model export.
+- **Validate:** test playback in your own experience. The browser simulation cannot establish Roblox playback quality or asset access.
+
+</details>
+
+| Runs on your device | Export target | Status |
+|---|---|---|
+| Browser audio reconstruction | Roblox Luau / Studio model | Experimental playback |
+
+
 ## how it works
 
 1. Choose an audio file.
