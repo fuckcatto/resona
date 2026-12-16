@@ -2,9 +2,9 @@
 
 <img src="docs/readme/reconstruction.svg" width="100%" alt="Illustrated reconstruction pipeline">
 
-<img src="docs/readme/access.svg" width="100%" alt="CLOSED PROJECT — Public viewing only · no public use or redistribution permission">
+<img src="docs/readme/access.svg" width="100%" alt="CLOSED SOURCE — Public-facing product · proprietary implementation">
 
-<p><a href="#overview"><img src="docs/readme/action-0.svg" width="180" alt="Overview"></a> <a href="#project-rules"><img src="docs/readme/action-1.svg" width="180" alt="Project rules"></a> <a href="#status"><img src="docs/readme/action-2.svg" width="180" alt="Experimental status"></a></p>
+<p><a href="https://resona.lol"><img src="docs/readme/action-0.svg" width="180" alt="Open Resona"></a> <a href="#project-rules"><img src="docs/readme/action-1.svg" width="180" alt="Project rules"></a> <a href="#status"><img src="docs/readme/action-2.svg" width="180" alt="Experimental status"></a></p>
 
 ## Overview
 
@@ -12,11 +12,10 @@ Audio reconstruction research for Roblox. The browser-based reconstruction pipel
 
 ## Status
 
-Experimental reconstruction research. Browser simulation is not proof of in-game playback quality. The existing public site is not an invitation to use or redistribute the implementation.
+Experimental reconstruction research. Browser simulation is not proof of in-game playback quality. You may use the public-facing converter as intended; the browser preview is experimental.
 
 ## Project rules
 
-- No public use without explicit permission.
-- No copying, modifying, redistribution or republishing without permission.
-- Existing public website visibility does not grant a license. Audio rights remain with their owners.
-
+- You may use Resona's public-facing tools and their intended exports.
+- Resona's source code and implementation are proprietary. Do not copy, modify, reuse or redistribute the implementation without permission.
+- Only convert audio you own or have permission to use.
